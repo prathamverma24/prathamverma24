@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 💫 About Me
+
 
 👋 Hi, I'm **Pratham Verma**, a Computer Science Engineering student passionate about AI/ML and Full-Stack Development.
 
